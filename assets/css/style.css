@@ -6,6 +6,10 @@
 .inscription {
     display: flex;
     flex-direction: column;
+}
+
+form {
+    display: flex;
     justify-content: center;
 }
 
@@ -13,6 +17,15 @@
     visibility: hidden;
 }
 
-.active{
+.active {
     visibility: visible;
+}
+
+.avatar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    margin: 0 auto;
+    gap: 60px;
+    padding: 40px;
 }
