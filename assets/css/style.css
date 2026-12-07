@@ -3,9 +3,16 @@
     padding: 0;
 }
 
+main {
+    position: relative;
+}
+
 .inscription {
     display: flex;
     flex-direction: column;
+    position: absolute;
+    right: 500px;
+    top: 150px;
 }
 
 form {
