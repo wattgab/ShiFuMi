@@ -1,0 +1,10 @@
+const inscription = document.querySelector('.inscription');
+const jeu = document.querySelector('.game');
+const footer = document.querySelector('footer');
+const formulaire = document.querySelector('.inscription form');
+const champPseudo = document.querySelector('#pseudo');
+const boutonsAvatar = document.querySelectorAll('.avatar button');
+const pseudoAffiche = document.querySelector('.pseudo-avatar p');
+const avatarAffiche = document.querySelector('.pseudo-avatar img');
+const compteurs = document.querySelectorAll('.compteur p');
+const choixPossibles = ['pierre', 'feuille', 'ciseaux'];
