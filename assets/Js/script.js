@@ -29,3 +29,25 @@ function afficherEcran(nom) {
     jeu.classList.toggle('hidden', !enJeu);
     footer.classList.toggle('hidden', !enJeu);
 }
+
+function afficherMain(choix, suffixe) {
+    choixPossibles.forEach(function (nom) {
+        const image = document.querySelector('.img-choice-' + nom + suffixe);
+        const aGarder = nom === (choix || 'pierre');
+
+        image.style.display = aGarder ? 'block' : 'none';
+        image.style.visibility = choix ? '' : 'hidden';
+    });
+}
+
+function afficherMain(choix, suffixe) {
+    choixPossibles.forEach(function (nom) {
+        const image = document.querySelector('.img-choice-' + nom + suffixe);
+
+        if (nom === choix) {
+            image.style.display = 'block';
+        } else {
+            image.style.display = 'none';
+        }
+    });
+}
