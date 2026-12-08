@@ -16,13 +16,25 @@ main {
     display: flex;
     flex-direction: column;
     position: absolute;
-    right: 500px;
+    right: 450px;
     top: 150px;
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.avatar button {
+    background: transparent;
 }
 
 form {
     display: flex;
     justify-content: center;
+}
+
+label {
+    color: black;
+    padding-right: 20px;
 }
 
 .hidden {
