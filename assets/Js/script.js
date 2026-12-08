@@ -51,3 +51,11 @@ function afficherMain(choix, suffixe) {
         }
     });
 }
+
+function afficherScores() {
+    compteurs[0].textContent = scoreJoueur;
+
+    if (compteurs[1]) {
+        compteurs[1].textContent = scoreAdversaire;
+    }
+}
