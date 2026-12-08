@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.victoire {
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    position: relative;
+}
+
+.inscription {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 430px;
+    top: 150px;
+    background-color: black;
+    padding: 20px;
+    border-radius: 20px;
+    border: dashed 1px white;
+}
+
+
+.avatar button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.img-button {
+    width: 5vw;
+    height: 10vh;
+}
+
+.selector-game {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.jouer {
+    border: 2px dashed white;
+    color: white;
+    padding: 20px 40px;
+    cursor: pointer;
+    background-color: black;
+}
+
+.abandonner {
+    border: 2px dashed white;
+    color: white;
+    padding: 20px 25px;
+    cursor: pointer;
+    background-color: black;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+}
+
+label {
+    color: white;
+    padding-right: 20px;
+}
+
+.avatar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    margin: 0 auto;
+    gap: 60px;
+    padding: 40px;
+}
+
+.avatar button.selected {
+    outline: 3px solid white;
+    border-radius: 50%;
+}
+
+.line {
+    border: 1px solid white;
+    width: 14vw;
+    margin: 10px;
+}
+
+.game {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 85dvh;
+    margin: 0;
+
+}
+
+.rules-compteur {
+    display: flex;
+    flex-direction: column;
+}
+
+.rules {
+    border: 2px dashed white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.compteur {
+    padding: 20px;
+    border: 2px white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.compteur p {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 32px;
+    align-items: center;
+}
+
+p {
+    font-size: 18px;
+}
+
+.button-choice {
+    display: flex;
+    flex-direction: column;
+    border: none;
+    border: 2px solid white
+}
+
+.hidden,
+.hidden * {
+    visibility: hidden;
+}
+
+.active {
+    visibility: visible;
+}
+
+.img-choice-ciseaux {
+    display: none;
+    width: 25vw;
+}
+
+.img-choice-feuille {
+    display: none;
+    width: 25vw;
+}
+
+.img-choice-pierre {
+    display: flex;
+    width: 25vw;
+}
+
+.img-choice-ciseaux-adv {
+    display: flex;
+    width: 25vw;
+}
+
+.img-choice-feuille-adv {
+    display: none;
+    width: 25vw;
+}
+
+.img-choice-pierre-adv {
+    display: none;
+    width: 25vw;
+}
+
+.pseudo-avatar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.pseudo-avatar img {
+    width: 4vw;
+}
+
+.pseudo-avatar p {
+    font-size: 24px;
+}
+
+.defaite {
+    position: absolute;
+    right: 525px;
+    top: 150px;
+    display: flex;
+    justify-content: center;
+    font-size: 28px;
+    gap: 20px;
+    border: 1px dashed white;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.defaite img {
+    width: 10vw;
+}
+
+.victoire {
+    position: absolute;
+    right: 505px;
+    top: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    gap: 20px;
+    border: 1px dashed white;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.victoire img {
+    width: 8vw;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+footer button {
+    font-size: 18px;
+}
+
+.rejouer {
+    position: absolute;
+    left: 250px;
+    padding: 20px 40px;
+    border: 2px dashed white;
+    color: white;
+    cursor: pointer;
+    background-color: black;
+}
+
+.conceder {
+    position: absolute;
+    right: 420px;
+    padding: 20px 40px;
+    border: 2px dashed white;
+    color: white;
+    cursor: pointer;
+    background-color: black;
+}
