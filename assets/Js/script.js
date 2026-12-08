@@ -8,3 +8,16 @@ const pseudoAffiche = document.querySelector('.pseudo-avatar p');
 const avatarAffiche = document.querySelector('.pseudo-avatar img');
 const compteurs = document.querySelectorAll('.compteur p');
 const choixPossibles = ['pierre', 'feuille', 'ciseaux'];
+
+// tableau qui permet de savoir qui bat quoi 
+const bat = {
+    pierre: 'ciseaux',
+    feuille: 'pierre',
+    ciseaux: 'feuille'
+};
+
+const manchesMax = 10;
+let avatarChoisi = null;
+let manches = 0;
+let scoreJoueur = 0;
+let scoreAdversaire = 0;
