@@ -18,13 +18,45 @@ main {
     position: absolute;
     right: 450px;
     top: 150px;
-    background-color: whitesmoke;
+    background-color: black;
     padding: 20px;
     border-radius: 20px;
+    border: dashed 1px white;
 }
+
 
 .avatar button {
     background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.img-button {
+    width: 5vw;
+    height: 10vh;
+}
+
+.selector-game {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.jouer {
+    border: 2px dashed white;
+    color: white;
+    padding: 20px 40px;
+    cursor: pointer;
+    background-color: black;
+}
+
+.abandonner {
+    border: 2px dashed white;
+    color: white;
+    padding: 20px 25px;
+    cursor: pointer;
+    background-color: black;
 }
 
 form {
@@ -33,16 +65,8 @@ form {
 }
 
 label {
-    color: black;
+    color: white;
     padding-right: 20px;
-}
-
-.hidden {
-    visibility: hidden;
-}
-
-.active {
-    visibility: visible;
 }
 
 .avatar {
@@ -54,15 +78,30 @@ label {
     padding: 40px;
 }
 
+.avatar button.selected {
+    outline: 3px solid white;
+    border-radius: 50%;
+}
+
 .line {
     border: 1px solid white;
-    width: 10vw;
+    width: 14vw;
     margin: 10px;
 }
 
 .game {
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 85dvh;
+    margin: 0;
+
+}
+
+.rules-compteur {
+    display: flex;
+    flex-direction: column;
 }
 
 .rules {
@@ -70,11 +109,21 @@ label {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    gap: 20px;
+    padding: 10px;
 }
 
 .compteur {
     padding: 20px;
     border: 2px white;
+}
+
+.compteur p {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 32px;
+    align-items: center;
 }
 
 p {
@@ -84,4 +133,91 @@ p {
 .button-choice {
     display: flex;
     flex-direction: column;
+    gap: 20px;
+    border: none;
+    border: 1px solid white
+}
+
+.hidden,
+.hidden * {
+    visibility: hidden;
+}
+
+.active {
+    visibility: visible;
+}
+
+.img-choice-ciseaux {
+    display: none;
+    width: 25vw;
+}
+
+.img-choice-feuille {
+    display: none;
+    width: 25vw;
+}
+
+.img-choice-pierre {
+    display: flex;
+    width: 25vw;
+}
+
+.img-choice-ciseaux-adv {
+    display: flex;
+    width: 25vw;
+}
+
+.img-choice-feuille-adv {
+    display: none;
+    width: 25vw;
+}
+
+.img-choice-pierre-adv {
+    display: none;
+    width: 25vw;
+}
+
+.pseudo-avatar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.pseudo-avatar img {
+    width: 4vw;
+}
+
+.pseudo-avatar p {
+    font-size: 24px;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+footer button {
+    font-size: 18px;
+}
+
+.rejouer {
+    position: absolute;
+    left: 250px;
+    padding: 20px 40px;
+    border: 2px dashed white;
+    color: white;
+    cursor: pointer;
+    background-color: black;
+}
+
+.conceder {
+    position: absolute;
+    right: 420px;
+    padding: 20px 40px;
+    border: 2px dashed white;
+    color: white;
+    cursor: pointer;
+    background-color: black;
 }

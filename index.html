@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="assets/css/style.css">
-    <script src="/assets/Js/script.js" defer></script>
+    <script src="assets/Js/script.js" defer></script>
     <title>ShiFuMi</title>
 </head>
 
@@ -14,9 +14,9 @@
         <h1 class="title">Shi Fu Mi</h1>
     </header>
     <main>
-        <section class="inscription active">
+        <section class="inscription hidden">
             <form action="" method="post">
-                <label for="Pseudo">Entrer votre pseudo</label>
+                <label for="pseudo">Entrer votre pseudo</label>
                 <input type="text" name="pseudo" id="pseudo" placeholder="wattgab">
             </form>
             <div class="avatar">
@@ -27,48 +27,57 @@
                 <button><img src="assets/img/Avatar5.png" alt="avatar5"></button>
                 <button><img src="assets/img/Avatar6.png" alt="avatar6"></button>
                 <button><img src="assets/img/Avatar7.png" alt="avatar7"></button>
-                <button><img src="assets/img/Avatar8.png" alt="avatar8"></button
+                <button><img src="assets/img/Avatar8.png" alt="avatar8"></button>
             </div>
-            <button class="jouer">jouer</button>
+            <div class="selector-game">
+                <button class="jouer">Jouer</button>
+                <button class="abandonner">Abandonner</button>
+            </div>
         </section>
-        <section class="game hidden">
+        <section class="game active">
             <div class="button-choice">
-                <button class="ciseaux">Chosir le Ciseaux </button>
-                <img src="" alt="Ciseaux">
-                <button class="feuille">Choisir la Feuille</button>
-                <img src="" alt="Feuille">
-                <button class="pierre">Choisir la Pierre</button>
-                <img src="" alt="Pierre">
+                <button class="ciseaux"><img src="assets/img/Ciseaux.png" alt="Ciseaux" class="img-button"></button>
+                <button class="feuille"><img src="assets/img/feuille.png" alt="Feuille" class="img-button"></button>
+                <button class="pierre"><img src="assets/img/Pierre.png" alt="Pierre" class="img-button"></button>
             </div>
-            <div class="choix hidden">
-                <img src="" alt="choix-ciseaux" class="hidden">
-                <img src="" alt="choix-feuille" class="hidden">
-                <img src="" alt="choix-pierre" class="hidden">
+            <div class="choix active">
+                <img src="assets/img/Ciseaux.png" alt="choix-ciseaux" class="img-choice-ciseaux active">
+                <img src="assets/img/feuille.png" alt="choix-feuille" class="img-choice-feuille active">
+                <img src="assets/img/Pierre.png" alt="choix-pierre" class="img-choice-pierre active">
+                <div class="pseudo-avatar">
+                    <img src="assets/img/Avatar5.png" alt="image de profil">
+                    <p class="pseudo"> Michel</p>
+                </div>
             </div>
-            <div class="choix-adv hidden">
-                <img src="" alt="choix-ciseaux" class="hidden">
-                <img src="" alt="choix-feuille" class="hidden">
-                <img src="" alt="choix-pierre" class="hidden">
+            <div class="choix-adv active">
+                <img src="assets/img/Ciseaux.png" alt="choix-ciseaux" class="img-choice-ciseaux-adv ">
+                <img src="assets/img/feuille.png" alt="choix-feuille" class="img-choice-feuille-adv ">
+                <img src="assets/img/Pierre.png" alt="choix-pierre" class="img-choice-pierre-adv ">
             </div>
-            <div class="rules hidden">
-                <h2>Règle du jeu</h2>
-                <div class="line"></div>
-                <p>-- La Feuille bat la Pierre --</p>
-                <p>-- Les Ciseaux bat la Feuille --</p>
-                <p>-- la Pierre bat les Ciseaux --</p>
-                <div class="line"></div>
-                <p>-- +1 point en cas de victoire --</p>
-                <p>-- 0 point en cas de défatie --</p>
-                <p>-- 0 point en cas d'égalité --</p>
-                <div class="compteur hidden">
+            <div class="rules-compteur">
+                <div class="rules active">
+                    <h2>Règle du jeu</h2>
+                    <div class="line"></div>
+                    <p>-- La Feuille bat la Pierre --</p>
+                    <p>-- Les Ciseaux battent la Feuille --</p>
+                    <p>-- la Pierre bat les Ciseaux --</p>
+                    <div class="line"></div>
+                    <p>-- +1 point en cas de victoire --</p>
+                    <p>-- 0 point en cas de défaite --</p>
+                    <p>-- 0 point en cas d'égalité --</p>
+                </div>
+                <div class="compteur active">
                     <h2>Compteur de points</h2>
+                    <p>0</p>
+                    <h2>Compteur de points adverse</h2>
                     <p>0</p>
                 </div>
             </div>
         </section>
     </main>
     <footer>
-        <button class="rejouer hidden">rejouer</button>
+        <button class="rejouer active">Rejouer</button>
+        <button class="conceder active">Concéder</button>
     </footer>
 </body>
 
