@@ -14,7 +14,7 @@
         <h1 class="title">Shi Fu Mi</h1>
     </header>
     <main>
-        <section class="inscription active">
+        <section class="inscription hidden">
             <form action="" method="post">
                 <label for="Pseudo"></label>
                 <input type="text" name="pseudo" id="pseudo" placeholder="wattgab">
@@ -39,13 +39,18 @@
                 <button class="pierre">Choisir la Pierre</button>
                 <img src="" alt="Pierre">
             </div>
-            <div class="choix hidden">
+            <div class="choix active">
                 <img src="" alt="choix-ciseaux" class="hidden">
                 <img src="" alt="choix-feuille" class="hidden">
                 <img src="" alt="choix-pierre" class="hidden">
             </div>
-            <div class="rules hidden">
-                <h2>règle du jeu</h2>
+            <div class="choix-adv active">
+                <img src="" alt="choix-ciseaux" class="hidden">
+                <img src="" alt="choix-feuille" class="hidden">
+                <img src="" alt="choix-pierre" class="hidden">
+            </div>
+            <div class="rules active">
+                <h2>Règle du jeu</h2>
                 <div class="line"></div>
                 <p>-- La Feuille bat la Pierre --</p>
                 <p>-- Les Ciseaux bat la Feuille --</p>
@@ -54,15 +59,15 @@
                 <p>-- +1 point en cas de victoire --</p>
                 <p>-- 0 point en cas de défatie --</p>
                 <p>-- 0 point en cas d'égalité --</p>
-            </div>
-            <div class="victory-compte">
-                <h2>Compteur de points</h2>
-                <p>0</p>
+                <div class="compteur">
+                    <h2>Compteur de points</h2>
+                    <p>0</p>
+                </div>
             </div>
         </section>
     </main>
     <footer>
-
+        <button class="rejouer">rejouer</button>
     </footer>
 </body>
 
