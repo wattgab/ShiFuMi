@@ -21,3 +21,11 @@ let avatarChoisi = null;
 let manches = 0;
 let scoreJoueur = 0;
 let scoreAdversaire = 0;
+
+function afficherEcran(nom) {
+    const enJeu = nom === 'jeu';
+
+    inscription.classList.toggle('hidden', enJeu);
+    jeu.classList.toggle('hidden', !enJeu);
+    footer.classList.toggle('hidden', !enJeu);
+}
