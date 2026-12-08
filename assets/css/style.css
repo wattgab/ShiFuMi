@@ -8,6 +8,17 @@ body {
     color: white;
 }
 
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.victoire {
+    display: flex;
+    justify-content: center;
+}
+
 main {
     position: relative;
 }
@@ -16,7 +27,7 @@ main {
     display: flex;
     flex-direction: column;
     position: absolute;
-    right: 450px;
+    right: 430px;
     top: 150px;
     background-color: black;
     padding: 20px;
@@ -116,6 +127,9 @@ label {
 .compteur {
     padding: 20px;
     border: 2px white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .compteur p {
@@ -133,9 +147,8 @@ p {
 .button-choice {
     display: flex;
     flex-direction: column;
-    gap: 20px;
     border: none;
-    border: 1px solid white
+    border: 2px solid white
 }
 
 .hidden,
@@ -190,6 +203,41 @@ p {
 
 .pseudo-avatar p {
     font-size: 24px;
+}
+
+.defaite {
+    position: absolute;
+    right: 525px;
+    top: 150px;
+    display: flex;
+    justify-content: center;
+    font-size: 28px;
+    gap: 20px;
+    border: 1px dashed white;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.defaite img {
+    width: 10vw;
+}
+
+.victoire {
+    position: absolute;
+    right: 505px;
+    top: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    gap: 20px;
+    border: 1px dashed white;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.victoire img {
+    width: 8vw;
 }
 
 footer {
