@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, serif;
 }
 
 body {
@@ -8,10 +9,12 @@ body {
     color: white;
 }
 
+
 header {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .victoire {
@@ -27,7 +30,7 @@ main {
     display: flex;
     flex-direction: column;
     position: absolute;
-    right: 430px;
+    right: 420px;
     top: 150px;
     background-color: black;
     padding: 20px;
@@ -52,22 +55,27 @@ main {
     flex-direction: row;
     justify-content: center;
     gap: 20px;
+    border-radius: 10px;
 }
 
 .jouer {
     border: 2px dashed white;
+    border-radius: 10px;
     color: white;
     padding: 20px 40px;
     cursor: pointer;
     background-color: black;
+    font-size: 14px;
 }
 
 .abandonner {
     border: 2px dashed white;
+    border-radius: 10px;
     color: white;
     padding: 20px 25px;
     cursor: pointer;
     background-color: black;
+    font-size: 14px;
 }
 
 form {
@@ -89,7 +97,12 @@ label {
     padding: 40px;
 }
 
-.avatar button.selected {
+.avatar img {
+    width: 6vw;
+}
+
+
+.selected {
     outline: 3px solid white;
     border-radius: 50%;
 }
@@ -117,11 +130,13 @@ label {
 
 .rules {
     border: 2px dashed white;
+    border-radius: 10px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 20px;
     padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .compteur {
@@ -207,7 +222,7 @@ p {
 
 .defaite {
     position: absolute;
-    right: 525px;
+    right: 430px;
     top: 150px;
     display: flex;
     justify-content: center;
@@ -216,6 +231,7 @@ p {
     border: 1px dashed white;
     border-radius: 20px;
     padding: 10px;
+    border-radius: 10px;
 }
 
 .defaite img {
@@ -234,6 +250,7 @@ p {
     border: 1px dashed white;
     border-radius: 20px;
     padding: 10px;
+    border-radius: 10px;
 }
 
 .victoire img {
@@ -250,19 +267,23 @@ footer button {
     font-size: 18px;
 }
 
+.victoire-defaite {
+    display: flex;
+    flex-direction: row;
+}
+
 .rejouer {
-    position: absolute;
-    left: 250px;
+    border-radius: 10px;
     padding: 20px 40px;
     border: 2px dashed white;
     color: white;
     cursor: pointer;
     background-color: black;
+    margin-right: 40px;
 }
 
 .conceder {
-    position: absolute;
-    right: 420px;
+    border-radius: 10px;
     padding: 20px 40px;
     border: 2px dashed white;
     color: white;

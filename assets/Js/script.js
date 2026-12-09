@@ -43,6 +43,10 @@ function afficherFin() {
         blocVictoire.style.display = 'none';
         blocDefaite.style.display = '';
         afficherEcran('fin');
+    } else if (scoreJoueur = scoreAdversaire) {
+        blocVictoire.style.display = 'none';
+        blocDefaite.style.display = '';
+        afficherEcran(`fin`);
     }
 }
 
@@ -94,7 +98,6 @@ function jouerManche(choixJoueur) {
     afficherMain(choixAdversaire, '-adv');
 
     if (choixJoueur === choixAdversaire) {
-        // Égalité : personne ne marque
     } else if (choixJoueur === 'pierre' && choixAdversaire === 'ciseaux') {
         scoreJoueur++;
     } else if (choixJoueur === 'feuille' && choixAdversaire === 'pierre') {
@@ -102,7 +105,6 @@ function jouerManche(choixJoueur) {
     } else if (choixJoueur === 'ciseaux' && choixAdversaire === 'feuille') {
         scoreJoueur++;
     } else {
-        // Tous les autres cas : l'adversaire gagne
         scoreAdversaire++;
     }
     manches++;
