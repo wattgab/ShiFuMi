@@ -12,12 +12,6 @@ const resultat = document.querySelector('.victoire-defaite');
 const blocVictoire = document.querySelector('.victoire');
 const blocDefaite = document.querySelector('.defaite');
 
-// tableau qui permet de savoir qui bat quoi 
-const bat = {
-    pierre: 'ciseaux',
-    feuille: 'pierre',
-    ciseaux: 'feuille'
-};
 
 const manchesMax = 10;
 let avatarChoisi = null;
@@ -99,12 +93,18 @@ function jouerManche(choixJoueur) {
     afficherMain(choixJoueur, '');
     afficherMain(choixAdversaire, '-adv');
 
-    if (bat[choixJoueur] === choixAdversaire) {
+    if (choixJoueur === choixAdversaire) {
+        // Égalité : personne ne marque
+    } else if (choixJoueur === 'pierre' && choixAdversaire === 'ciseaux') {
         scoreJoueur++;
-    } else if (bat[choixAdversaire] === choixJoueur) {
+    } else if (choixJoueur === 'feuille' && choixAdversaire === 'pierre') {
+        scoreJoueur++;
+    } else if (choixJoueur === 'ciseaux' && choixAdversaire === 'feuille') {
+        scoreJoueur++;
+    } else {
+        // Tous les autres cas : l'adversaire gagne
         scoreAdversaire++;
     }
-
     manches++;
     afficherScores();
 
